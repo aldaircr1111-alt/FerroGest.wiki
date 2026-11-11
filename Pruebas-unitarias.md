@@ -1,0 +1,1 @@
+Este archivo muestra las pruebas que se realizaron en nuestro sistema con los distintos resultados que nos ofrecio(Archivo disponible en formato excel en gitbook)
