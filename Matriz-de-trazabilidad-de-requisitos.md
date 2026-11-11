@@ -1,0 +1,1 @@
+Esta matriz expone los requisitos funcionales con sus casos de uso(Archivo disponible en gitbook)
